@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+backend/vendor/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+frontend/.next/
+frontend/out/
+
+# Laravel
+backend/storage/*.key
+backend/bootstrap/cache/*.php
+backend/.phpunit.result.cache
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Vercel
+.vercel
